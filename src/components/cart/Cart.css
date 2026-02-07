@@ -1,0 +1,35 @@
+.cart-container {
+  padding: 20px;
+  border-radius: 5px;
+}
+
+.cart-title {
+  margin-bottom: 20px;
+}
+
+.cart-item {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  border: 1px solid #ccc;
+  padding: 10px;
+  margin-bottom: 10px;
+  border-radius: 5px;
+}
+
+.cart-item img {
+  margin-right: 15px;
+}
+
+.quantity-controls button {
+  margin: 0 5px;
+  padding: 5px 10px;
+  cursor: pointer;
+}
+
+.cart-total {
+  margin-top: 20px;
+  text-align: right;
+  border-top: 2px solid #333;
+  padding-top: 10px;
+}
